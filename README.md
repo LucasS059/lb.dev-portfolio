@@ -33,4 +33,4 @@ src/
 scripts/       gera o HTML das páginas no build
 ```
 
-A Vercel publica a cada mudança na branch `main`.
+O Render publica a cada mudança na branch `main`.
