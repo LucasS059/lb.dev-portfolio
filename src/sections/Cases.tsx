@@ -49,7 +49,7 @@ export function Cases() {
           </div>
           <div className="case-text">
             <h3>O CNPJ ganhou letras</h3>
-            <p>Na Wassamara, ajudei a adaptar APIs em C# e .NET que só esperavam números.</p>
+            <p>Na Wassamara, ajudei a adaptar sistemas em C#, .NET e Node.js que só esperavam números.</p>
           </div>
         </article>
       </div>
