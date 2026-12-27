@@ -1,14 +1,22 @@
 {
-  "name": "Lucas Silva Barboza — Desenvolvedor Fullstack",
-  "short_name": "Lucas Barboza",
+  "name": "Lucas Barboza",
+  "short_name": "lb.dev",
   "description": "Portfólio de Lucas Silva Barboza, Desenvolvedor Fullstack.",
   "lang": "pt-BR",
   "start_url": "/",
   "icons": [
-    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ],
-  "theme_color": "#0D1117",
-  "background_color": "#0D1117",
+  "theme_color": "#08090a",
+  "background_color": "#08090a",
   "display": "standalone"
 }
