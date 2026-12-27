@@ -2,6 +2,8 @@
 
 Portfólio de Lucas Barboza, no ar em https://www.lucasbarboza.dev.br
 
+<img src="docs/site.webp" alt="Página inicial do portfólio" width="100%">
+
 ## Tecnologias
 
 React, TypeScript e Vite, com CSS puro. O HTML de cada página é gerado no build.
