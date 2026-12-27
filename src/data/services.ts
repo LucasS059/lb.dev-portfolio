@@ -1,0 +1,51 @@
+export const services = [
+  {
+    name: 'Site de uma página',
+    description:
+      'Tudo em uma tela que a pessoa rola: o que você faz, fotos, endereço e um botão para o WhatsApp. Bom para quem tem um negócio pequeno ou um serviço principal.',
+    price: 'R$ 800',
+    deadline: '2 a 3 semanas',
+  },
+  {
+    name: 'Site completo',
+    description:
+      'De quatro a seis páginas separadas, com menu: início, serviços, sobre, trabalhos feitos e contato com formulário. Bom para quem tem vários serviços e quer explicar cada um.',
+    price: 'R$ 1.800',
+    deadline: '4 a 6 semanas',
+  },
+  {
+    name: 'Sistema sob medida',
+    description:
+      'Login, cadastros e a tarefa que mais toma tempo na sua empresa. Depois, o sistema cresce por etapas.',
+    price: 'R$ 3.500',
+    deadline: '8 a 12 semanas',
+  },
+  {
+    name: 'Automação e integração',
+    description:
+      'Uma tarefa que passa a ser feita sozinha: lembretes no WhatsApp, Pix ou uma planilha que se atualiza.',
+    price: 'R$ 1.200',
+    deadline: '2 a 3 semanas',
+  },
+]
+
+export const terms = [
+  {
+    name: 'Pagamento',
+    description: 'Metade para começar e metade na entrega. O valor final depende do que você quer colocar.',
+  },
+  {
+    name: 'Ajustes',
+    description: 'Duas rodadas de ajustes estão incluídas. Antes da entrega, você vê tudo em um endereço de teste.',
+  },
+  {
+    name: 'Domínio e servidor',
+    description:
+      'Não estão incluídos. Ficam no seu nome, e você paga direto a cada empresa. Antes de começar, eu passo uma estimativa.',
+  },
+  {
+    name: 'Depois da entrega',
+    description:
+      'Se algo que eu fiz não funcionar, corrijo sem custo por 30 dias. Trocar textos e fotos ou criar algo novo tem orçamento à parte.',
+  },
+]
