@@ -12,7 +12,7 @@ export const experience = [
       'Projeto pessoal, no ar. Next.js, Node.js, PostgreSQL e AWS, com pagamento e WhatsApp integrados.',
   },
   {
-    place: 'Instituto Mauá',
+    place: 'Instituto Mauá de Tecnologia',
     period: '2023 a 2027',
     description: 'Ciência da Computação, com conclusão prevista para dezembro de 2027.',
   },
