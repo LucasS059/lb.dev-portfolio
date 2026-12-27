@@ -16,11 +16,20 @@ export const modernization = {
 
 export const cases: Case[] = [
   {
+    title: 'O chamado chega sozinho na equipe',
+    text: 'O cliente abre o chamado em uma tela do próprio sistema, e ele aparece no Linear para a equipe da Wassamara atender. Fiz a tela e a integração.',
+    steps: [
+      { label: 'Cliente abre o chamado', status: 'No sistema' },
+      { label: 'API do Linear', status: 'Chamado criado' },
+      { label: 'Equipe', status: 'Atende', result: 'done' },
+    ],
+  },
+  {
     title: 'Uma vaga, dois cliques no mesmo segundo',
     text: 'Um sistema comum pode confirmar os dois, e a loja descobre só quando chegam dois carros. No Trimo, o PostgreSQL trava a agenda por um instante e só um entra.',
     steps: [
-      { label: 'Ana clicou às 14:02:07', status: 'Ficou com a vaga', result: 'done' },
-      { label: 'Bruno clicou às 14:02:07', status: 'Escolhe outro horário', result: 'failed' },
+      { label: 'Ana, às 14:02:07', status: 'Ficou com a vaga', result: 'done' },
+      { label: 'Bruno, às 14:02:07', status: 'Vê outro horário', result: 'failed' },
     ],
   },
   {
