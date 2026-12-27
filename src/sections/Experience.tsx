@@ -5,18 +5,18 @@ export function Experience() {
   return (
     <section className="section container" id="sobre">
       <h2>Experiência</h2>
-      <p className="lead">
-        No tempo livre, gosto de construir os meus próprios sistemas. Fora do código, curto carros, motos e basquete, e
-        às vezes vou a Interlagos ver as corridas.
-      </p>
-      <div className="experience">
+      <p className="lead">Meu estágio, o sistema que mantenho no ar e a faculdade.</p>
+      <div className="panel experience">
         <img src="/img/lucas.webp" alt="Lucas Barboza de terno em frente ao Museu do Ipiranga" loading="lazy" />
-        <ul className="timeline">
-          {experience.map(({ place, period, description }) => (
+        <ul>
+          {experience.map(({ place, period, description, technologies }) => (
             <li key={place}>
-              <h3>{place}</h3>
-              <span>{period}</span>
+              <div className="experience-header">
+                <h3>{place}</h3>
+                <span>{period}</span>
+              </div>
               <p>{description}</p>
+              <p className="experience-technologies">{technologies}</p>
             </li>
           ))}
         </ul>

@@ -2,18 +2,19 @@ export const experience = [
   {
     place: 'Wassamara',
     period: 'desde nov. 2025',
-    description:
-      'Estagiário de desenvolvimento, remoto. Modernização de um sistema antigo em Node.js e Docker, configuração do novo servidor Linux, APIs em C# e .NET e ajustes em um sistema em PHP.',
+    description: 'Estágio em desenvolvimento, remoto. Trabalho em várias frentes: telas, APIs, integrações, servidor, publicação automática e alertas.',
+    technologies: 'Node.js, PostgreSQL, C#, .NET, PHP, Docker, AWS e GitHub Actions',
   },
   {
     place: 'Trimo OS',
     period: 'desde jun. 2026',
-    description:
-      'Projeto pessoal, no ar. Next.js, Node.js, PostgreSQL e AWS, com pagamento e WhatsApp integrados.',
+    description: 'Projeto pessoal, no ar. Trabalho nas telas, na API, no banco de dados e no servidor.',
+    technologies: 'Next.js, React, TypeScript, Node.js, PostgreSQL e AWS',
   },
   {
     place: 'Instituto Mauá de Tecnologia',
     period: '2023 a 2027',
-    description: 'Ciência da Computação, com conclusão prevista para dezembro de 2027.',
+    description: 'Ciência da Computação. Nos projetos integradores, trabalhei em aplicativos para celular.',
+    technologies: 'React Native, TypeScript e Flutter',
   },
 ]
