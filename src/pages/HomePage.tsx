@@ -19,7 +19,7 @@ export function HomePage() {
       <Stack />
       <Automation />
       <Certificates />
-      <Contact title="Vamos conversar?" text="Para uma vaga ou um projeto.">
+      <Contact title="Vamos conversar?" text="Precisa de um site, sistema ou automação? Me conte a ideia.">
         <a className="button secondary" href={site.resume} download>
           Baixar currículo
         </a>
