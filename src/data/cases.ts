@@ -1,6 +1,6 @@
 import type { Step } from '../components/StepList'
 
-type Case = { title: string; text: string; steps: Step[] }
+export type Case = { title: string; text: string; steps: Step[]; featured?: boolean }
 
 export const modernization = {
   title: 'Um sistema de mais de dez anos, que não podia parar',
@@ -26,6 +26,7 @@ export const cases: Case[] = [
   },
   {
     title: 'Uma vaga, dois cliques no mesmo segundo',
+    featured: true,
     text: 'Um sistema comum pode confirmar os dois, e a loja descobre só quando chegam dois carros. No Trimo, o PostgreSQL trava a agenda por um instante e só um entra.',
     steps: [
       { label: 'Ana, às 14:02:07', status: 'Ficou com a vaga', result: 'done' },
@@ -34,6 +35,7 @@ export const cases: Case[] = [
   },
   {
     title: 'Esse pagamento é verdadeiro?',
+    featured: true,
     text: 'Nenhum aviso é aceito só porque chegou. O servidor confere quem mandou e pergunta ao Mercado Pago antes de dar baixa.',
     steps: [
       { label: 'Aviso de pagamento', status: 'Chegou' },

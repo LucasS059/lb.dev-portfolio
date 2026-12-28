@@ -27,7 +27,7 @@ npm run dev
 src/
   components/  peças usadas nas páginas
   sections/    seções da página inicial
-  pages/       página inicial e página de serviços
+  pages/       página inicial, serviços e casos
   data/        textos, projetos, preços e links
   styles/      estilo base
 scripts/       gera o HTML das páginas no build

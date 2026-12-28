@@ -2,7 +2,11 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { createServer } from 'vite'
 
-const pages = { '/': 'dist/index.html', '/servicos': 'dist/servicos.html' }
+const pages = {
+  '/': 'dist/index.html',
+  '/servicos': 'dist/servicos.html',
+  '/problemas': 'dist/problemas.html',
+}
 const root = '<div id="root"></div>'
 
 const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, ws: false } })
