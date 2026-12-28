@@ -1,7 +1,14 @@
-.project + .project {
+.mobile-projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
   margin-top: 110px;
-  padding-top: 110px;
-  border-top: 1px solid var(--border);
+}
+
+.mobile-projects .project {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
 }
 
 .project h3 {
@@ -18,12 +25,12 @@
   flex-wrap: wrap;
 }
 
-.project-info p {
+.project p {
   margin-top: 14px;
   max-width: 35em;
 }
 
-.project-info .highlight {
+.project .highlight {
   color: var(--text);
 }
 
@@ -56,23 +63,17 @@
   box-shadow: 0 0 0 1px #3a3c42;
 }
 
-.mobile-project {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 64px;
-}
-
-.mobile-project .project-info {
-  display: block;
-  margin-bottom: 0;
-  align-self: center;
-}
-
 .phone-pair {
   display: flex;
   justify-content: center;
   gap: 22px;
   align-items: flex-start;
+  height: 460px;
+  padding-top: 48px;
+  margin-bottom: 36px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #17181b;
 }
 
 .phone-pair img {
@@ -80,8 +81,8 @@
   border: 6px solid #050506;
   box-shadow: 0 0 0 1px #3a3c42;
   flex: none;
-  width: 248px;
-  height: 537px;
+  width: 230px;
+  height: 498px;
 }
 
 .project-numbers {
@@ -105,19 +106,13 @@
   color: var(--text);
 }
 
-.images-first .phone-pair {
-  order: -1;
-}
-
-.mobile-project .step-list {
+.mobile-projects .step-list {
   margin-top: 28px;
-  max-width: 460px;
 }
 
-.project-note {
+.mobile-projects .project-note {
   font-size: 16px;
   margin-top: 18px;
-  max-width: 29em;
 }
 
 .phone-pair img + img {
@@ -129,18 +124,7 @@
   column-gap: 32px;
 }
 
-@media (min-width: 1001px) and (max-width: 1180px) {
-  .phone-pair img {
-    width: 190px;
-    height: 411px;
-  }
-}
-
 @media (max-width: 1000px) {
-  .mobile-project {
-    grid-template-columns: 1fr;
-  }
-
   .project-phones {
     gap: 18px;
   }
@@ -154,23 +138,32 @@
     font-size: 48px;
   }
 
-  .images-first .phone-pair {
-    order: 0;
+  .phone-pair {
+    height: 340px;
+    padding-top: 36px;
+    gap: 14px;
+  }
+
+  .phone-pair img {
+    width: 150px;
+    height: 325px;
+    border-radius: 22px;
+    border-width: 5px;
   }
 }
 
 @media (max-width: 700px) {
-  .project + .project {
+  .mobile-projects {
+    grid-template-columns: minmax(0, 1fr);
     margin-top: 72px;
-    padding-top: 72px;
+  }
+
+  .mobile-projects .project + .project {
+    margin-top: 72px;
   }
 
   .project h3 {
     font-size: 32px;
-  }
-
-  .mobile-project {
-    gap: 40px;
   }
 
   .project-screen {
@@ -199,17 +192,6 @@
     flex: none;
   }
 
-  .phone-pair {
-    gap: 14px;
-  }
-
-  .phone-pair img {
-    border-radius: 22px;
-    border-width: 5px;
-    width: 136px;
-    height: 294px;
-  }
-
   .project-numbers {
     gap: 16px;
     margin-top: 36px;
@@ -233,6 +215,7 @@
 @media (max-width: 374px) {
   .phone-pair {
     gap: 10px;
+    height: 280px;
   }
 
   .phone-pair img {

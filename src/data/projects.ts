@@ -11,7 +11,6 @@ export type MobileProjectData = {
   steps: Step[]
   note?: string
   images: Image[]
-  imagesFirst?: boolean
 }
 
 export const trimoScreens: TrimoScreen[] = [
@@ -65,6 +64,5 @@ export const mobileProjects: MobileProjectData[] = [
       { src: '/img/fitmind-inicio.webp', alt: 'Tela inicial do FitMind' },
       { src: '/img/fitmind-mapa.webp', alt: 'Mapa de lugares no FitMind' },
     ],
-    imagesFirst: true,
   },
 ]

@@ -8,9 +8,11 @@ export function Projects() {
   return (
     <Section id="projetos" title="Projetos">
       <TrimoProject />
-      {mobileProjects.map((project) => (
-        <MobileProject key={project.name} project={project} />
-      ))}
+      <div className="mobile-projects">
+        {mobileProjects.map((project) => (
+          <MobileProject key={project.name} project={project} />
+        ))}
+      </div>
     </Section>
   )
 }
