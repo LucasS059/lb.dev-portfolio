@@ -38,7 +38,7 @@ export const mobileProjects: MobileProjectData[] = [
     name: 'Confere',
     description:
       'Compara um TCC com a lista de exigências do professor. Quando encontra a prova, mostra o trecho e a página. Quando não encontra, pede que o aluno revise.',
-    role: 'Projeto de uma equipe de seis. Trabalhei nas telas e no login, e um colega cuidou da IA e dos arquivos.',
+    role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe de seis. Trabalhei nas telas e no login, e um colega cuidou da IA e dos arquivos.',
     steps: [
       { label: 'Exigências do professor', status: 'Cadastradas' },
       { label: 'TCC em PDF ou Word', status: 'Enviado' },
@@ -54,7 +54,7 @@ export const mobileProjects: MobileProjectData[] = [
     name: 'FitMind',
     description:
       'Grava corridas, caminhadas e pedaladas pelo GPS, desenha o percurso no mapa e encontra quadras e parques por perto. A IA responde olhando os últimos treinos da pessoa.',
-    role: 'Projeto em equipe no Instituto Mauá de Tecnologia. Trabalhei na gravação do treino, no mapa e na conversa com a IA.',
+    role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe. Trabalhei na gravação do treino, no mapa e na conversa com a IA.',
     steps: [
       { label: 'Distância e calorias', status: 'Calculadas na hora' },
       { label: 'Quadras e parques', status: 'Até 5 km' },

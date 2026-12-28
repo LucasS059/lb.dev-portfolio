@@ -169,7 +169,7 @@
   .project-screen {
     height: 340px;
     aspect-ratio: auto;
-    margin-right: -20px;
+    margin-right: calc(-1 * var(--gutter));
     border-radius: 4px 0 0 4px;
   }
 

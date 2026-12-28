@@ -12,6 +12,10 @@
   border-radius: 4px;
 }
 
+.experience ul {
+  display: grid;
+}
+
 .experience li {
   padding: 36px 0 40px;
   border-top: 1px solid var(--border);
