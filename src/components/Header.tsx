@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
+import { Logo } from './Logo'
+import { useActiveSection } from './useActiveSection'
 import './Header.css'
 
 const sections = [
@@ -11,6 +13,7 @@ const sections = [
 export function Header({ sectionsPath }: { sectionsPath: string }) {
   const [open, setOpen] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
+  const active = useActiveSection()
   const close = () => setOpen(false)
 
   useEffect(() => {
@@ -28,7 +31,7 @@ export function Header({ sectionsPath }: { sectionsPath: string }) {
     <header className="header">
       <div className="container">
         <a className="brand" href="/" aria-label="lb.dev, início">
-          lb.dev
+          <Logo />
         </a>
         <button
           ref={menuButton}
@@ -42,11 +45,16 @@ export function Header({ sectionsPath }: { sectionsPath: string }) {
         </button>
         <nav id="nav" className={open ? 'open' : undefined} aria-label="Principal">
           {sections.map(({ id, label }) => (
-            <a key={id} href={`${sectionsPath}#${id}`} onClick={close}>
+            <a
+              key={id}
+              href={`${sectionsPath}#${id}`}
+              aria-current={active === id ? 'true' : undefined}
+              onClick={close}
+            >
               {label}
             </a>
           ))}
-          <a href="/servicos" onClick={close}>
+          <a href="/servicos" aria-current={sectionsPath ? 'page' : undefined} onClick={close}>
             Serviços
           </a>
           <a className="button" href="#contato" onClick={close}>
