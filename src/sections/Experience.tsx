@@ -1,13 +1,12 @@
+import { Section } from '../components/Section'
 import { experience } from '../data/experience'
 import './Experience.css'
 
 export function Experience() {
   return (
-    <section className="section container" id="sobre">
-      <h2>Experiência</h2>
-      <p className="lead">Meu estágio, o sistema que mantenho no ar e a faculdade.</p>
-      <div className="panel experience">
-        <img src="/img/lucas.webp" alt="Lucas Barboza de terno em frente ao Museu do Ipiranga" loading="lazy" />
+    <Section id="sobre" title="Experiência" lead="Meu estágio, o sistema que mantenho no ar e a faculdade." light>
+      <div className="experience">
+        <img src="/img/lucas-museu.jpg" alt="Lucas Barboza de terno em frente ao Museu do Ipiranga" loading="lazy" />
         <ul>
           {experience.map(({ place, period, description, technologies }) => (
             <li key={place}>
@@ -21,6 +20,6 @@ export function Experience() {
           ))}
         </ul>
       </div>
-    </section>
+    </Section>
   )
 }

@@ -1,19 +1,14 @@
 .automation {
   display: grid;
-  grid-template-columns: 5fr 6fr;
-}
-
-.automation-options {
-  padding: 28px;
+  grid-template-columns: 5fr 7fr;
+  gap: 64px;
 }
 
 .automation-options button {
   width: 100%;
   display: block;
-  padding: 22px 24px;
-  border-radius: 12px;
-  position: relative;
-  transition: background 0.2s;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
 }
 
 .automation-options b {
@@ -21,7 +16,7 @@
   font-weight: 500;
   font-size: 25px;
   letter-spacing: -0.025em;
-  color: #7b808a;
+  color: var(--muted);
   transition: color 0.2s;
 }
 
@@ -30,18 +25,17 @@
   color: var(--text);
 }
 
+.automation-options button:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
 .automation-options [aria-pressed=true] {
-  background: var(--surface-strong);
+  border-top-color: var(--text);
 }
 
 .automation-result {
-  border-left: 1px solid var(--border);
-  background: #0c0d0f;
-  padding: 44px;
-  min-height: 520px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  min-height: 430px;
+  padding-top: 24px;
 }
 
 .automation-label {
@@ -50,10 +44,11 @@
 }
 
 .automation-today {
-  font-size: 21px;
-  line-height: 1.4;
-  letter-spacing: -0.015em;
-  margin-bottom: 34px;
+  color: var(--text);
+  font-size: 30px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin-bottom: 40px;
 }
 
 .automation-label + .step-list {
@@ -82,7 +77,7 @@
   align-items: center;
   gap: 18px 32px;
   flex-wrap: wrap;
-  margin-top: 22px;
+  margin-top: 56px;
 }
 
 .automation-footer a:not(.button) {
@@ -91,23 +86,14 @@
 
 @media (max-width: 1000px) {
   .automation {
-    grid-template-columns: 1fr;
-  }
-
-  .automation-result {
-    border-left: 0;
-    border-top: 1px solid var(--border);
-    min-height: 470px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
   }
 }
 
 @media (max-width: 700px) {
-  .automation-options {
-    padding: 12px;
-  }
-
   .automation-options button {
-    padding: 16px;
+    padding: 17px 0;
   }
 
   .automation-options b {
@@ -115,9 +101,11 @@
   }
 
   .automation-result {
-    padding: 26px 22px;
-    min-height: 500px;
-    justify-content: flex-start;
+    min-height: 450px;
+  }
+
+  .automation-today {
+    font-size: 23px;
   }
 }
 

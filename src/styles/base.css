@@ -5,6 +5,22 @@
   --border: rgba(255, 255, 255, 0.09);
   --text: #f7f8f8;
   --muted: #9a9fa8;
+  --action: #eceded;
+  --action-hover: #ffffff;
+  --action-text: #08090a;
+}
+
+.light {
+  --background: #f2f3f5;
+  --surface: #ffffff;
+  --surface-strong: #e3e5e9;
+  --border: rgba(8, 9, 10, 0.16);
+  --text: #08090a;
+  --muted: #565c66;
+  --action: #08090a;
+  --action-hover: #2a2c31;
+  --action-text: #f7f8f8;
+  color-scheme: light;
 }
 
 * {
@@ -70,11 +86,11 @@ h1 {
 
 h2 {
   color: var(--text);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  line-height: 1.06;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
   text-wrap: balance;
-  font-size: clamp(36px, 4.6vw, 60px);
+  font-size: clamp(40px, 5.4vw, 74px);
 }
 
 h3 {
@@ -87,7 +103,7 @@ h3 {
 }
 
 :focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--text);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -96,14 +112,6 @@ h3 {
   width: calc(100% - 64px);
   max-width: 1200px;
   margin-inline: auto;
-}
-
-.section {
-  padding-top: 160px;
-}
-
-.section > h2 {
-  margin-bottom: 44px;
 }
 
 .skip-link {
@@ -129,13 +137,13 @@ h3 {
   border-radius: 9px;
   font-weight: 500;
   text-decoration: none;
-  background: #eceded;
-  color: #08090a;
+  background: var(--action);
+  color: var(--action-text);
   transition: background 0.15s;
 }
 
 .button:hover {
-  background: #fff;
+  background: var(--action-hover);
 }
 
 .button.secondary {
@@ -154,30 +162,18 @@ h3 {
   flex-wrap: wrap;
 }
 
-.panel {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  overflow: hidden;
-  position: relative;
-}
-
 .tabs {
   display: flex;
-  gap: 4px;
-  padding: 4px;
-  border-radius: 11px;
-  background: #08090a;
-  border: 1px solid var(--border);
+  gap: 0 28px;
+  flex-wrap: wrap;
 }
 
 .tabs button {
   min-height: 44px;
-  padding: 0 16px;
-  border-radius: 8px;
-  font-weight: 500;
-  font-size: 16px;
-  transition: background 0.15s, color 0.15s;
+  padding: 0;
+  border-bottom: 1px solid transparent;
+  font-size: 17px;
+  transition: color 0.15s, border-color 0.15s;
 }
 
 .tabs button:hover {
@@ -186,14 +182,8 @@ h3 {
 
 .tabs button[aria-selected=true],
 .tabs button[aria-pressed=true] {
-  background: #2a2c31;
   color: var(--text);
-}
-
-.lead {
-  font-size: 20px;
-  max-width: 34em;
-  margin: -24px 0 44px;
+  border-color: currentColor;
 }
 
 @media (max-width: 700px) {
@@ -201,34 +191,8 @@ h3 {
     width: calc(100% - 40px);
   }
 
-  .section {
-    padding-top: 104px;
-  }
-
-  .section > h2 {
-    margin-bottom: 28px;
-  }
-
   .tabs {
-    width: 100%;
-  }
-
-  .tabs button {
-    flex: 1;
-    padding: 0 8px;
-    text-align: center;
-  }
-
-  .lead {
-    margin: -8px 0 30px;
-    font-size: 18px;
-  }
-}
-
-@media (max-width: 374px) {
-  .tabs:not(.stack-filter) button {
-    font-size: 14px;
-    padding: 0 4px;
+    column-gap: 22px;
   }
 }
 

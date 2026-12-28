@@ -15,7 +15,7 @@ export function TrimoProject() {
   }
 
   return (
-    <article className="panel">
+    <article className="project">
       <div className="project-info">
         <div>
           <h3>Trimo OS</h3>

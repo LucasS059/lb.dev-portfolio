@@ -12,17 +12,16 @@
 
 .certificates .certificate-image {
   aspect-ratio: 1.414;
-  border-radius: 12px;
+  border-radius: 4px;
   overflow: hidden;
   background: #fff;
   margin-bottom: 14px;
   border: 1px solid var(--border);
-  opacity: 0.86;
-  transition: opacity 0.15s;
 }
 
-.certificates a:hover .certificate-image {
-  opacity: 1;
+.certificates a:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .certificates .certificate-image img {
@@ -42,12 +41,12 @@
   margin: 0;
 }
 
-#certificados {
-  padding-top: 110px;
+#certificados h2 {
+  font-size: 40px;
 }
 
-#certificados h2 {
-  font-size: 36px;
+#certificados .section-header {
+  margin-bottom: 40px;
 }
 
 @media (max-width: 1000px) {

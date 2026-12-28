@@ -3,7 +3,7 @@ import { StepList } from './StepList'
 
 export function MobileProject({ project }: { project: MobileProjectData }) {
   return (
-    <article className={`panel mobile-project${project.imagesFirst ? ' images-first' : ''}`}>
+    <article className={`project mobile-project${project.imagesFirst ? ' images-first' : ''}`}>
       <div className="project-info">
         <h3>{project.name}</h3>
         <p>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Section } from '../components/Section'
 import { StepList } from '../components/StepList'
 import { automations } from '../data/automations'
 import { site } from '../data/site'
@@ -8,10 +9,13 @@ export function Automation() {
   const [selected, setSelected] = useState(automations[0])
 
   return (
-    <section className="section container" id="automacao">
-      <h2>O que posso automatizar para você</h2>
-      <p className="lead">Se alguém repete a mesma tarefa todo dia, um sistema pode fazer no lugar.</p>
-      <div className="panel automation">
+    <Section
+      id="automacao"
+      title="O que posso automatizar para você"
+      lead="Se alguém repete a mesma tarefa todo dia, um sistema pode fazer no lugar."
+      light
+    >
+      <div className="automation">
         <div className="automation-options">
           {automations.map((automation) => (
             <button
@@ -39,6 +43,6 @@ export function Automation() {
           Pedir um orçamento
         </a>
       </div>
-    </section>
+    </Section>
   )
 }
