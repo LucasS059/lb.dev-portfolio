@@ -10,9 +10,6 @@ services:
       - type: rewrite
         source: /servicos
         destination: /servicos.html
-      - type: rewrite
-        source: /problemas
-        destination: /problemas.html
     headers:
       - path: /assets/*
         name: Cache-Control
