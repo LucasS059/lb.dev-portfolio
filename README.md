@@ -2,7 +2,7 @@
 
 Portfólio de Lucas Barboza, no ar em https://www.lucasbarboza.dev.br
 
-<img src="docs/site.webp" alt="Página inicial do portfólio" width="100%">
+<img src="docs/site.jpg" alt="Página inicial do portfólio" width="100%">
 
 ## Tecnologias
 
