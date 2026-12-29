@@ -17,7 +17,14 @@ export function ServicesPage() {
             {services.map((service) => (
               <li key={service.name}>
                 <h3>{service.name}</h3>
-                <p>{service.description}</p>
+                <p>
+                  {service.description}
+                  {service.example && (
+                    <span className="service-example">
+                      Exemplo: <a href={service.example.url}>{service.example.label}</a>
+                    </span>
+                  )}
+                </p>
                 <div className="service-price">
                   a partir de<b>{service.price}</b>
                   {service.deadline}
@@ -39,7 +46,7 @@ export function ServicesPage() {
         </div>
       </section>
       <Automation />
-      <Contact title="Me conta a sua ideia" text="Escreva em poucas linhas o que você precisa." />
+      <Contact title="Me conta a sua ideia" text="Conte o que a sua empresa faz, o que você precisa e para quando." />
     </Layout>
   )
 }

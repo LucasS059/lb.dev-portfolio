@@ -12,20 +12,24 @@ export function Cases() {
           <p>{modernization.text}</p>
           <p className="highlight">{modernization.technologies}</p>
         </div>
-        <ul className="before-after">
-          <li className="before-after-head">
-            <span />
-            <span>Antes</span>
-            <b>Depois</b>
-          </li>
-          {modernization.changes.map(({ topic, before, after }) => (
-            <li key={topic}>
-              <span>{topic}</span>
-              <span>{before}</span>
-              <b>{after}</b>
-            </li>
-          ))}
-        </ul>
+        <table className="before-after">
+          <thead>
+            <tr>
+              <td />
+              <th scope="col">Antes</th>
+              <th scope="col">Depois</th>
+            </tr>
+          </thead>
+          <tbody>
+            {modernization.changes.map(({ topic, before, after }) => (
+              <tr key={topic}>
+                <th scope="row">{topic}</th>
+                <td>{before}</td>
+                <td>{after}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </article>
       {cases.map(({ title, text, steps }) => (
         <article className="case" key={title}>

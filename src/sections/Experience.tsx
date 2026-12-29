@@ -6,7 +6,7 @@ export function Experience() {
   return (
     <Section id="sobre" title="Experiência" lead="Meu estágio, o sistema que mantenho no ar e a faculdade." light>
       <div className="experience">
-        <img src="/img/lucas-museu.jpg" alt="Lucas Barboza de terno em frente ao Museu do Ipiranga" loading="lazy" />
+        <img src="/img/lucas-museu.webp" alt="Lucas Barboza de terno em frente ao Museu do Ipiranga" loading="lazy" />
         <ul>
           {experience.map(({ place, period, description, technologies }) => (
             <li key={place}>

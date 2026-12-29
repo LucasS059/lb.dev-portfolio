@@ -31,11 +31,20 @@
   border-bottom: 1px solid var(--border);
 }
 
+.service-example {
+  display: block;
+  margin-top: 12px;
+}
+
+.service-example a {
+  color: var(--text);
+}
+
 .services b {
   display: block;
   font-size: 46px;
   line-height: 1.15;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
   font-weight: 400;
   color: var(--text);
 }

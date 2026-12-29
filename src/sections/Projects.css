@@ -11,6 +11,30 @@
   grid-template-rows: subgrid;
 }
 
+@media (min-width: 701px) {
+  .mobile-projects .project:nth-child(3) {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 48px;
+    margin-top: 88px;
+  }
+
+  .project:nth-child(3) .phone-pair {
+    grid-row: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .project:nth-child(3) h3 {
+    grid-area: 2 / 2;
+  }
+
+  .project:nth-child(3) p {
+    grid-area: 3 / 2;
+  }
+}
+
 .project h3 {
   font-size: 40px;
   letter-spacing: -0.035em;
@@ -121,7 +145,7 @@
 
 #projetos .actions {
   align-items: center;
-  column-gap: 32px;
+  gap: 20px 32px;
 }
 
 @media (max-width: 1000px) {

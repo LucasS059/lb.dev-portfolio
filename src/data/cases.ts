@@ -4,7 +4,7 @@ type Case = { title: string; text: string; steps: Step[] }
 
 export const modernization = {
   title: 'Um sistema de mais de dez anos, que não podia parar',
-  text: 'No estágio, assumi um sistema antigo no meio de uma modernização iniciada por outro desenvolvedor. Entendi o que existia, continuei a parte que atende vários clientes no mesmo sistema, configurei o novo servidor do zero e coloquei a nova versão em produção.',
+  text: 'No estágio, assumi um sistema antigo no meio de uma modernização iniciada por outro desenvolvedor. Entendi o que existia, continuei a parte que atende vários clientes no mesmo sistema, configurei o novo servidor do zero e coloquei a nova versão em produção. Também trabalhei na publicação automática e nos alertas.',
   technologies: 'Node.js, PostgreSQL, Docker, Nginx, AWS e GitHub Actions',
   changes: [
     { topic: 'Instalação', before: 'Uma por cliente', after: 'Uma para todos' },

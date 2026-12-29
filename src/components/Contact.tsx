@@ -1,25 +1,24 @@
 import type { ReactNode } from 'react'
 import { site } from '../data/site'
+import { ContactForm } from './ContactForm'
 import { CopyEmailButton } from './CopyEmailButton'
 import './Contact.css'
 
-type ContactProps = { title: string; text: ReactNode; children?: ReactNode }
+type ContactProps = { title: string; text: ReactNode }
 
-export function Contact({ title, text, children }: ContactProps) {
+export function Contact({ title, text }: ContactProps) {
   return (
     <section className="contact" id="contato">
       <div className="container">
         <div>
           <h2>{title}</h2>
           <p>{text}</p>
+          <div className="contact-email">
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+            <CopyEmailButton />
+          </div>
         </div>
-        <div className="actions">
-          <a className="button" href={`mailto:${site.email}`}>
-            Escrever um e-mail
-          </a>
-          <CopyEmailButton />
-          {children}
-        </div>
+        <ContactForm />
       </div>
     </section>
   )

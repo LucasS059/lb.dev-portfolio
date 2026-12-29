@@ -38,7 +38,7 @@ export function Automation() {
         <p>
           Agenda, Pix, avisos e planilhas já funcionam assim no <a href={site.trimo}>Trimo OS</a>.
         </p>
-        <a className="button" href={`mailto:${site.email}?subject=${encodeURIComponent('Orçamento de automação')}`}>
+        <a className="button" href="#contato">
           Pedir um orçamento
         </a>
       </div>

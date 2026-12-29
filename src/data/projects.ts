@@ -52,4 +52,14 @@ export const mobileProjects: MobileProjectData[] = [
       { src: '/img/fitmind-mapa.webp', alt: 'Mapa de lugares no FitMind' },
     ],
   },
+  {
+    name: 'Extintores do Metrô',
+    description:
+      'Cadastra os extintores das estações do Metrô de São Paulo e gera um QR Code para cada um. Pelo celular, dá para consultar o local, a validade e as manutenções.',
+    role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe. Trabalhei nas telas e no servidor, no meu primeiro contato com Flutter.',
+    images: [
+      { src: '/img/metro-inicio.webp', alt: 'Tela inicial do aplicativo de extintores' },
+      { src: '/img/metro-consulta.webp', alt: 'Consulta de um extintor pelo número' },
+    ],
+  },
 ]

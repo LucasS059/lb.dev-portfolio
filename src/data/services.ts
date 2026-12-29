@@ -10,6 +10,7 @@ export const services = [
     name: 'Site completo',
     description:
       'De quatro a seis páginas separadas, com menu: início, serviços, sobre, trabalhos feitos e contato com formulário. Bom para quem tem vários serviços e quer explicar cada um.',
+    example: { label: 'este portfólio', url: '/' },
     price: 'R$ 1.800',
     deadline: '4 a 6 semanas',
   },
@@ -17,6 +18,7 @@ export const services = [
     name: 'Sistema sob medida',
     description:
       'Login, cadastros e a tarefa que mais toma tempo na sua empresa. Depois, o sistema cresce por etapas.',
+    example: { label: 'Trimo OS', url: 'https://trimo.app.br' },
     price: 'R$ 3.500',
     deadline: '8 a 12 semanas',
   },
@@ -39,9 +41,9 @@ export const terms = [
     description: 'Duas rodadas de ajustes estão incluídas. Antes da entrega, você vê tudo em um endereço de teste.',
   },
   {
-    name: 'Domínio e servidor',
+    name: 'Custos de terceiros',
     description:
-      'Não estão incluídos. Ficam no seu nome, e você paga direto a cada empresa. Antes de começar, eu passo uma estimativa.',
+      'Domínio, servidor, envio de WhatsApp e taxas de pagamento não estão incluídos. Ficam no seu nome, e você paga direto a cada empresa. Antes de começar, eu passo uma estimativa.',
   },
   {
     name: 'Depois da entrega',

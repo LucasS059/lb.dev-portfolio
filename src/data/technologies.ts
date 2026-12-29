@@ -48,8 +48,8 @@ export const projectFilters: ProjectFilter[] = [
     uses: ['JavaScript', 'React Native', 'PostgreSQL', 'Git'],
   },
   {
-    name: 'Metrô SP',
-    uses: ['Flutter', 'MySQL'],
+    name: 'Metrô',
+    uses: ['Flutter', 'Node.js', 'MySQL'],
   },
   {
     name: 'Wassamara',
