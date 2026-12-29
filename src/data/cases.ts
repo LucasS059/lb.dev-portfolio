@@ -17,7 +17,7 @@ export const modernization = {
 export const cases: Case[] = [
   {
     title: 'Uma vaga, dois cliques no mesmo segundo',
-    text: 'Um sistema comum pode confirmar os dois, e a loja descobre só quando chegam dois carros. No Trimo, o PostgreSQL trava a agenda por um instante e só um entra.',
+    text: 'Sem proteção, os dois pedidos podem ser confirmados, e a loja descobre só quando chegam dois carros. No Trimo, o PostgreSQL trava a agenda por um instante e só um entra.',
     steps: [
       { label: 'Ana, às 14:02:07', status: 'Ficou com a vaga', result: 'done' },
       { label: 'Bruno, às 14:02:07', status: 'Vê outro horário', result: 'failed' },

@@ -1,5 +1,5 @@
 .section {
-  padding: 150px 0;
+  padding: 110px 0;
   background: var(--background);
   color: var(--muted);
 }
@@ -14,7 +14,7 @@
   grid-template-columns: 5fr 7fr;
   gap: 24px 64px;
   align-items: end;
-  margin-bottom: 72px;
+  margin-bottom: 56px;
 }
 
 .section-header p {
@@ -25,12 +25,12 @@
 
 @media (max-width: 900px) {
   .section {
-    padding: 96px 0;
+    padding: 64px 0;
   }
 
   .section-header {
     grid-template-columns: minmax(0, 1fr);
-    margin-bottom: 44px;
+    margin-bottom: 36px;
   }
 
   .section-header p {

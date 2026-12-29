@@ -11,16 +11,4 @@ export const certificates = [
     file: '/certificados/jogos-python.pdf',
     image: '/img/cert-jogos-python.webp',
   },
-  {
-    name: 'Imersão Front-End',
-    issuer: 'Alura, 2025',
-    file: '/certificados/imersao-frontend.pdf',
-    image: '/img/cert-imersao-frontend.webp',
-  },
-  {
-    name: 'HTML e CSS',
-    issuer: 'Alura, 2025',
-    file: '/certificados/html-css.pdf',
-    image: '/img/cert-html-css.webp',
-  },
 ]

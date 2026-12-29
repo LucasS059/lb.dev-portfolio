@@ -1,5 +1,4 @@
 import type { MobileProjectData } from '../data/projects'
-import { StepList } from './StepList'
 
 export function MobileProject({ project }: { project: MobileProjectData }) {
   return (
@@ -13,7 +12,6 @@ export function MobileProject({ project }: { project: MobileProjectData }) {
       <p>
         {project.description} <span className="highlight">{project.role}</span>
       </p>
-      <StepList steps={project.steps} />
       {project.note && <p className="project-note">{project.note}</p>}
     </article>
   )

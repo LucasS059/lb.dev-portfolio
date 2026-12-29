@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Section } from '../components/Section'
-import { projectFilters, technologies } from '../data/technologies'
+import { projectFilters, technologyGroups } from '../data/technologies'
 import './Stack.css'
 
 export function Stack() {
@@ -15,14 +15,19 @@ export function Stack() {
           </button>
         ))}
       </div>
-      <ul className="technologies">
-        {technologies.map(({ name, icon, inverted }) => (
-          <li key={name} className={filter.uses && !filter.uses.includes(name) ? 'dimmed' : undefined}>
-            <img src={icon} alt="" className={inverted ? 'inverted' : undefined} loading="lazy" />
-            {name}
-          </li>
-        ))}
-      </ul>
+      {technologyGroups.map((group) => (
+        <div key={group.name} className="technology-group">
+          <h3>{group.name}</h3>
+          <ul className="technologies">
+            {group.technologies.map(({ name, icon, inverted }) => (
+              <li key={name} className={filter.uses && !filter.uses.includes(name) ? 'dimmed' : undefined}>
+                <img src={icon} alt="" className={inverted ? 'inverted' : undefined} loading="lazy" />
+                {name}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </Section>
   )
 }

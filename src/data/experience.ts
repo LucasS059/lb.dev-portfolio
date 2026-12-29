@@ -15,6 +15,6 @@ export const experience = [
     place: 'Instituto Mauá de Tecnologia',
     period: '2023 a 2027',
     description: 'Ciência da Computação. Nos projetos integradores, trabalhei em aplicativos para celular.',
-    technologies: 'React Native, TypeScript e Flutter',
+    technologies: 'React Native, TypeScript, Flutter e MySQL',
   },
 ]

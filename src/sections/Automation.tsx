@@ -13,7 +13,6 @@ export function Automation() {
       id="automacao"
       title="O que posso automatizar para você"
       lead="Se alguém repete a mesma tarefa todo dia, um sistema pode fazer no lugar."
-      light
     >
       <div className="automation">
         <div className="automation-options">
@@ -37,7 +36,7 @@ export function Automation() {
       </div>
       <div className="automation-footer">
         <p>
-          Agenda, Pix, avisos e planilhas já funcionam assim no Trimo OS. <a href="/servicos">Ver serviços e preços</a>
+          Agenda, Pix, avisos e planilhas já funcionam assim no <a href={site.trimo}>Trimo OS</a>.
         </p>
         <a className="button" href={`mailto:${site.email}?subject=${encodeURIComponent('Orçamento de automação')}`}>
           Pedir um orçamento

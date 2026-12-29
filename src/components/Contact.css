@@ -4,7 +4,7 @@
 }
 
 .contact .container {
-  padding: 150px 0 110px;
+  padding: 110px 0 90px;
   display: flex;
   justify-content: space-between;
   align-items: end;
@@ -17,6 +17,10 @@
   letter-spacing: -0.05em;
 }
 
+.contact p a {
+  color: var(--text);
+}
+
 .contact p {
   font-size: 20px;
   margin-top: 16px;
@@ -24,6 +28,6 @@
 
 @media (max-width: 700px) {
   .contact .container {
-    padding: 96px 0 72px;
+    padding: 64px 0 56px;
   }
 }

@@ -1,6 +1,7 @@
 import { Contact } from '../components/Contact'
 import { Layout } from '../components/Layout'
 import { services, terms } from '../data/services'
+import { Automation } from '../sections/Automation'
 import './ServicesPage.css'
 
 export function ServicesPage() {
@@ -37,6 +38,7 @@ export function ServicesPage() {
           </div>
         </div>
       </section>
+      <Automation />
       <Contact title="Me conta a sua ideia" text="Escreva em poucas linhas o que você precisa." />
     </Layout>
   )

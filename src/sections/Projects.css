@@ -7,7 +7,7 @@
 
 .mobile-projects .project {
   display: grid;
-  grid-row: span 5;
+  grid-row: span 4;
   grid-template-rows: subgrid;
 }
 
@@ -85,6 +85,10 @@
   height: 498px;
 }
 
+.project .project-caption {
+  font-size: 16px;
+}
+
 .project-numbers {
   display: grid;
   margin-top: 56px;
@@ -104,10 +108,6 @@
   letter-spacing: -0.05em;
   font-weight: 400;
   color: var(--text);
-}
-
-.mobile-projects .step-list {
-  margin-top: 28px;
 }
 
 .mobile-projects .project-note {

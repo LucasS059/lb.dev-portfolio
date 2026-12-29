@@ -3,7 +3,7 @@ import { site } from '../data/site'
 import { CopyEmailButton } from './CopyEmailButton'
 import './Contact.css'
 
-type ContactProps = { title: string; text: string; children?: ReactNode }
+type ContactProps = { title: string; text: ReactNode; children?: ReactNode }
 
 export function Contact({ title, text, children }: ContactProps) {
   return (

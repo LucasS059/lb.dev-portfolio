@@ -1,10 +1,15 @@
 .certificates {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
 }
 
 .certificates a {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: auto 1fr;
+  column-gap: 24px;
+  align-items: end;
   text-decoration: none;
   color: var(--text);
   line-height: 1.35;
@@ -15,7 +20,7 @@
   border-radius: 4px;
   overflow: hidden;
   background: #fff;
-  margin-bottom: 14px;
+  grid-row: span 2;
   border: 1px solid var(--border);
 }
 
@@ -30,6 +35,7 @@
 }
 
 .certificates span {
+  align-self: start;
   display: block;
   color: var(--muted);
   font-size: 16px;
@@ -49,14 +55,14 @@
   margin-bottom: 40px;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 900px) {
   .certificates {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
-}
 
-@media (max-width: 700px) {
-  .certificates {
-    gap: 24px 14px;
+  .certificates a {
+    grid-template-columns: 130px 1fr;
+    column-gap: 18px;
   }
 }

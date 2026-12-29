@@ -65,6 +65,7 @@ export function TrimoProject() {
           </div>
         )
       })}
+      <p className="project-caption">Telas com dados de demonstração.</p>
       <ul className="project-numbers">
         {trimoNumbers.map(({ value, label }) => (
           <li key={label}>

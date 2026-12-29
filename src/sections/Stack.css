@@ -2,6 +2,16 @@
   margin-bottom: 40px;
 }
 
+.technology-group + .technology-group {
+  margin-top: 56px;
+}
+
+.technology-group h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
 .technologies {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -18,10 +28,6 @@
   font-size: 20px;
   letter-spacing: -0.015em;
   transition: opacity 0.25s;
-}
-
-.technologies li:nth-last-child(-n + 3) {
-  border-bottom: 1px solid var(--border);
 }
 
 .technologies li.dimmed {
@@ -48,10 +54,6 @@
     min-height: 68px;
     font-size: 17px;
     gap: 14px;
-  }
-
-  .technologies li:nth-last-child(3) {
-    border-bottom: 0;
   }
 
   .technologies img {

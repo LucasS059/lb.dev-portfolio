@@ -7,7 +7,6 @@ const sections = [
   { id: 'projetos', label: 'Projetos' },
   { id: 'sobre', label: 'Experiência' },
   { id: 'stack', label: 'Stack' },
-  { id: 'automacao', label: 'Automação' },
 ]
 
 export function Header({ sectionsPath }: { sectionsPath: string }) {

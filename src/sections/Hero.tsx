@@ -29,8 +29,8 @@ export function Hero() {
             <a className="button" href="#projetos">
               Ver projetos
             </a>
-            <a className="text-link" href={site.github}>
-              GitHub
+            <a className="text-link" href={site.resume} download>
+              Currículo
             </a>
             <a className="text-link" href={site.linkedin}>
               LinkedIn
