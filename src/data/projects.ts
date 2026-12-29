@@ -61,7 +61,7 @@ export const mobileProjects: MobileProjectData[] = [
     role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe. Trabalhei nas telas e no servidor, no meu primeiro contato com Flutter.',
     images: [
       { src: '/img/metro-inicio.webp', alt: 'Tela inicial do aplicativo de extintores' },
-      { src: '/img/metro-consulta.webp', alt: 'Consulta de um extintor pelo número' },
+      { src: '/img/metro-registro.webp', alt: 'Cadastro de um extintor em quatro etapas' },
     ],
   },
 ]

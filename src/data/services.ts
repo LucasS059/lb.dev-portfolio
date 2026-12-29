@@ -3,6 +3,7 @@ export const services = [
     name: 'Site de uma página',
     description:
       'Tudo em uma tela que a pessoa rola: o que você faz, fotos, endereço e um botão para o WhatsApp. Bom para quem tem um negócio pequeno ou um serviço principal.',
+    example: { label: 'a página inicial deste portfólio', url: '/' },
     price: 'R$ 800',
     deadline: '2 a 3 semanas',
   },
@@ -10,7 +11,6 @@ export const services = [
     name: 'Site completo',
     description:
       'De quatro a seis páginas separadas, com menu: início, serviços, sobre, trabalhos feitos e contato com formulário. Bom para quem tem vários serviços e quer explicar cada um.',
-    example: { label: 'este portfólio', url: '/' },
     price: 'R$ 1.800',
     deadline: '4 a 6 semanas',
   },
@@ -44,7 +44,7 @@ export const terms = [
   {
     name: 'Custos de terceiros',
     description:
-      'Domínio, servidor, envio de WhatsApp e taxas de pagamento não estão incluídos. Ficam no seu nome, e você paga direto a cada empresa. Antes de começar, eu passo uma estimativa.',
+      'Domínio, servidor, envio de WhatsApp e taxas de pagamento não estão incluídos. As contas ficam no seu nome, e você paga direto a cada empresa. Antes de começar, eu passo uma estimativa.',
   },
   {
     name: 'Depois da entrega',

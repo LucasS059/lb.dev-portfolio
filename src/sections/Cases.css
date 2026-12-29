@@ -128,6 +128,10 @@
     padding: 16px 10px 16px 0;
   }
 
+  .before-after thead td {
+    width: 26%;
+  }
+
   .before-after td:last-child {
     font-size: 16px;
   }

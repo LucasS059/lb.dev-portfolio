@@ -55,7 +55,8 @@
   .experience > img {
     height: auto;
     min-height: 0;
-    aspect-ratio: 1;
+    aspect-ratio: 4 / 5;
+    object-position: 50% 60%;
   }
 
   .experience li {

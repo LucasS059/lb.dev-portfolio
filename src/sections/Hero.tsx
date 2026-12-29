@@ -23,7 +23,7 @@ export function Hero() {
           </p>
           <h1>Tiro sistemas do papel e coloco no ar.</h1>
           <p className="hero-text">
-            Faço sites, sistemas e automações, do primeiro desenho à publicação.
+            Faço sites, sistemas e automações. Cuido das telas, do servidor e do banco de dados, do primeiro desenho à publicação.
           </p>
           <p className="hero-links">
             <a className="button" href="#projetos">

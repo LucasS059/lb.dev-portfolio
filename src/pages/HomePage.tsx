@@ -20,7 +20,7 @@ export function HomePage() {
         title="Vamos conversar?"
         text={
           <>
-            Também faço sites, sistemas e automações para empresas. <a href="/servicos">Ver serviços e preços</a>
+            Escreva por aqui ou veja os <a href="/servicos">serviços e preços</a>.
           </>
         }
       />
