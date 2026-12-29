@@ -51,7 +51,7 @@ export function ContactForm() {
         Uso seus dados só para responder. O envio passa pelo FormSubmit, que entrega a mensagem no meu e-mail.
       </p>
       <p className="contact-status wide" role="status">
-        {status === 'sent' && 'Mensagem enviada. Respondo no e-mail que você informou.'}
+        {status === 'sent' && 'Mensagem enviada. Respondo em até 2 dias úteis, no e-mail que você informou.'}
         {status === 'failed' && `Não consegui enviar. Escreva para ${site.email}.`}
       </p>
     </form>

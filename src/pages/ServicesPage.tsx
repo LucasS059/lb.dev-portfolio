@@ -46,7 +46,7 @@ export function ServicesPage() {
         </div>
       </section>
       <Automation />
-      <Contact title="Me conta a sua ideia" text="Conte o que a sua empresa faz, o que você precisa e para quando." />
+      <Contact title="Me conta a sua ideia" text="Conte o que a sua empresa faz, o que você precisa e para quando. Respondo em até 2 dias úteis." />
     </Layout>
   )
 }
