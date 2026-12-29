@@ -139,6 +139,11 @@
   margin-top: 18px;
 }
 
+.project-code a {
+  color: var(--text);
+  font-weight: 500;
+}
+
 .phone-pair img + img {
   margin-top: 44px;
 }

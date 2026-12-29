@@ -34,7 +34,8 @@ export const services = [
 export const terms = [
   {
     name: 'Pagamento',
-    description: 'Metade para começar e metade na entrega. O valor final depende do que você quer colocar.',
+    description:
+      'Metade para começar e metade na entrega. O valor combinado por escrito só muda se você pedir algo novo, e eu aviso antes.',
   },
   {
     name: 'Ajustes',

@@ -7,6 +7,7 @@ export type MobileProjectData = {
   description: string
   role: string
   note?: string
+  code?: string
   images: Image[]
 }
 
@@ -47,6 +48,7 @@ export const mobileProjects: MobileProjectData[] = [
     description:
       'Grava corridas, caminhadas e pedaladas pelo GPS, desenha o percurso no mapa e encontra quadras e parques por perto. A IA responde olhando os últimos treinos da pessoa.',
     role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe. Trabalhei nas telas, na gravação do treino, no mapa, na conversa com a IA, no banco de dados e nas integrações.',
+    code: 'https://github.com/LucasS059/FitMind',
     images: [
       { src: '/img/fitmind-inicio.webp', alt: 'Tela inicial do FitMind' },
       { src: '/img/fitmind-mapa.webp', alt: 'Mapa de lugares no FitMind' },
