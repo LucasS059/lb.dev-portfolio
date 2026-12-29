@@ -35,7 +35,7 @@ export const mobileProjects: MobileProjectData[] = [
     name: 'Confere',
     description:
       'Compara um TCC com a lista de exigências do professor. Quando encontra a prova, mostra o trecho e a página. Quando não encontra, pede que o aluno revise.',
-    role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe de seis. Trabalhei nas telas, no login e no backend.',
+    role: 'Projeto acadêmico no Instituto Mauá de Tecnologia, em equipe de seis. Trabalhei nas telas e no login.',
     note: 'No teste da equipe com 8 TCCs, a IA aprovou 45 itens e acertou 42. Ela reconheceu 57% dos itens atendidos e deixou o resto para revisão.',
     images: [
       { src: '/img/confere-entrega.webp', alt: 'Nova entrega no Confere' },
