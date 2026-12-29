@@ -12,14 +12,14 @@ export function ContactForm() {
     const form = event.currentTarget
     setStatus('sending')
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(Object.fromEntries(new FormData(form))),
         signal: AbortSignal.timeout(60000),
       })
       const result = await response.json()
-      if (!response.ok || String(result.success) !== 'true') throw new Error()
+      if (!response.ok || !result.success) throw new Error()
       form.reset()
       setStatus('sent')
     } catch {
@@ -29,9 +29,10 @@ export function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={send}>
-      <input type="hidden" name="_subject" value="Contato pelo portfólio" />
-      <input type="hidden" name="_template" value="table" />
-      <input className="honeypot" type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input type="hidden" name="access_key" value={site.formKey} />
+      <input type="hidden" name="subject" value="Contato pelo portfólio" />
+      <input type="hidden" name="from_name" value="Portfólio" />
+      <input className="honeypot" type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <label>
         Nome
         <input name="nome" autoComplete="name" required maxLength={80} />
@@ -48,7 +49,7 @@ export function ContactForm() {
         {status === 'sending' ? 'Enviando...' : 'Enviar mensagem'}
       </button>
       <p className="contact-note wide">
-        Uso seus dados só para responder. O envio passa pelo FormSubmit, que entrega a mensagem no meu e-mail.
+        Uso seus dados só para responder. O envio passa pelo Web3Forms, que entrega a mensagem no meu e-mail.
       </p>
       <p className="contact-status wide" role="status">
         {status === 'sent' && 'Mensagem enviada. Respondo em até 2 dias úteis, no e-mail que você informou.'}
