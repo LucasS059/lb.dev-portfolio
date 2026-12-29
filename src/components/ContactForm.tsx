@@ -1,5 +1,6 @@
 import { type FormEvent, useState } from 'react'
 import { site } from '../data/site'
+import { formatPhone } from '../utils/formatPhone'
 
 type Status = 'idle' | 'sending' | 'sent' | 'failed'
 
@@ -43,7 +44,17 @@ export function ContactForm() {
       </label>
       <label className="wide">
         WhatsApp (opcional)
-        <input name="whatsapp" type="tel" autoComplete="tel" minLength={10} maxLength={20} />
+        <input
+          name="whatsapp"
+          type="tel"
+          autoComplete="tel-national"
+          placeholder="(11) 90000-0000"
+          pattern="\([0-9]{2}\) [0-9]{4,5}-[0-9]{4}"
+          title="Número com DDD"
+          onChange={(event) => {
+            event.target.value = formatPhone(event.target.value)
+          }}
+        />
       </label>
       <label className="wide">
         Mensagem
