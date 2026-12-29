@@ -42,6 +42,10 @@ export function ContactForm() {
         <input name="email" type="email" autoComplete="email" required maxLength={120} />
       </label>
       <label className="wide">
+        WhatsApp (opcional)
+        <input name="whatsapp" type="tel" autoComplete="tel" minLength={10} maxLength={20} />
+      </label>
+      <label className="wide">
         Mensagem
         <textarea name="mensagem" rows={4} required maxLength={3000} />
       </label>
@@ -52,7 +56,7 @@ export function ContactForm() {
         Uso seus dados só para responder. O envio passa pelo Web3Forms, que entrega a mensagem no meu e-mail.
       </p>
       <p className="contact-status wide" role="status">
-        {status === 'sent' && 'Mensagem enviada. Respondo em até 2 dias úteis, no e-mail que você informou.'}
+        {status === 'sent' && 'Mensagem enviada. Respondo em até 2 dias úteis.'}
         {status === 'failed' && `Não consegui enviar. Escreva para ${site.email}.`}
       </p>
     </form>
