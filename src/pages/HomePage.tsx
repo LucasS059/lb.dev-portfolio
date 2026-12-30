@@ -5,6 +5,7 @@ import { Certificates } from '../sections/Certificates'
 import { Experience } from '../sections/Experience'
 import { Hero } from '../sections/Hero'
 import { Projects } from '../sections/Projects'
+import { Services } from '../sections/Services'
 import { Stack } from '../sections/Stack'
 
 export function HomePage() {
@@ -12,6 +13,7 @@ export function HomePage() {
     <Layout sectionsPath="">
       <Hero />
       <Projects />
+      <Services />
       <Experience />
       <Cases />
       <Stack />

@@ -1,6 +1,7 @@
 export const services = [
   {
     name: 'Site de uma página',
+    summary: 'O que você faz, fotos, endereço e WhatsApp em uma tela.',
     description:
       'Tudo em uma tela que a pessoa rola: o que você faz, fotos, endereço e um botão para o WhatsApp. Bom para quem tem um negócio pequeno ou um serviço principal.',
     example: { label: 'a página inicial deste portfólio', url: '/' },
@@ -9,6 +10,7 @@ export const services = [
   },
   {
     name: 'Site completo',
+    summary: 'Quatro a seis páginas, com menu e formulário de contato.',
     description:
       'De quatro a seis páginas separadas, com menu: início, serviços, sobre, trabalhos feitos e contato com formulário. Bom para quem tem vários serviços e quer explicar cada um.',
     price: 'R$ 1.800',
@@ -16,6 +18,7 @@ export const services = [
   },
   {
     name: 'Sistema sob medida',
+    summary: 'Login, cadastros e a tarefa que mais toma tempo na empresa.',
     description:
       'Login, cadastros e a tarefa que mais toma tempo na sua empresa. Depois, o sistema cresce por etapas.',
     example: { label: 'Trimo OS', url: 'https://trimo.app.br' },
@@ -24,6 +27,7 @@ export const services = [
   },
   {
     name: 'Automação e integração',
+    summary: 'Lembretes no WhatsApp, Pix e planilhas que se atualizam.',
     description:
       'Uma tarefa que passa a ser feita sozinha: lembretes no WhatsApp, Pix ou uma planilha que se atualiza.',
     price: 'R$ 1.200',
